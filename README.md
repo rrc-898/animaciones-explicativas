@@ -1,5 +1,16 @@
 # Animaciones explicativas
 
+**Narrated study videos generated entirely from code.** The script is JavaScript, the voice is local
+text-to-speech (Kokoro), Whisper aligns every word to the audio, and a Canvas 2D engine animates diagrams
+in sync with the narration.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Canvas%202D-F7DF1E?logo=javascript&logoColor=black)
+![TTS](https://img.shields.io/badge/TTS-Kokoro-555)
+![Whisper](https://img.shields.io/badge/alignment-Whisper-412991)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+---
+
 Vídeos de apuntes con voz en off generados **enteramente por código**: el guion es
 un fichero JavaScript, la voz se sintetiza en local y la animación se sincroniza
 palabra a palabra con la locución.
